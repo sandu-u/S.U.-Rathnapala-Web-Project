@@ -1,5 +1,6 @@
 <html>
 	<head>
+		<meta charset="UTF-8">
     		<title>Pawfect Bites</title>
     		<link rel="stylesheet" href="blog.css">
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -21,7 +22,8 @@
 			<a href="about.html">About</a>
 			<a href="products.html">Products</a>
 			<a href="gallery.html">Gallery</a>
-    			<a href="blog.html">Blog</a>
+    			<a class="active" aria-current="page" href="blog.html">Blog</a>
+			<a href="feeding guide.html">Feeding Guide</a>
     			<a href="contact.html">Contact</a>
     			<a href="login.html">Login</a>
 		</nav><br><br>
@@ -82,14 +84,14 @@
 
 		<div class="comment-form">
                 	<h4>Leave a Comment</h4>
-                	<form>
+                	<form id="blogCommentForm">
 
 		<div class="form-row">
-                        <input type="text" placeholder="Your Name" required>
-                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" name="customer_name" placeholder="Your Name" required>
+                        <input type="email" name="customer_email" placeholder="Your Email" required>
                 </div>
                     
-			<textarea placeholder="Write your comment here..." rows="5" required></textarea><br><br>
+			<textarea name="comment" placeholder="Write your comment here..." rows="5" required></textarea><input type="hidden" name="post_id" value="1"><p id="blogCommentMessage" role="status" aria-live="polite"></p><br><br>
                     	<button type="submit" class="submit-btn">Post Comment</button>
                 	</form>
             	</div>
@@ -168,7 +170,7 @@
 		</div><br><br>
 
 
-		<div class="social-icons">
+		<center><div class="social-icons">
   			<a href="#"><i class="fab fa-instagram"></i></a>
   			<a href="#"><i class="fab fa-facebook"></i></a>
   			<a href="#"><i class="fab fa-tiktok"></i></a>
@@ -186,5 +188,9 @@
 			</div>
 		</div>
 
+		<script>
+			document.getElementById('blogCommentForm')?.addEventListener('submit',async e=>{e.preventDefault();const f=e.currentTarget,m=document.getElementById('blogCommentMessage'),b=f.querySelector('button');b.disabled=true;m.textContent='';try{const r=await fetch('backend/blog/comments.php',{method:'POST',body:new FormData(f),credentials:'same-origin'});const d=await r.json();m.textContent=d.message||'Request completed.';m.style.color=d.success?'#1f6b4a':'#b00020';if(d.success)f.reset();}catch(x){m.textContent='Could not connect to server.';m.style.color='#b00020';}finally{b.disabled=false;}});
+		</script>
+		<script src="shop.js"></script>
 	</body>
 </html>

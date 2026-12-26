@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Nunito:wght@400;600;700&display=swap');
 * {
     margin: 0;
     padding: 0;
@@ -6,11 +7,11 @@
 
 body {
     font-family: 'Segoe UI', sans-serif;
-    background: #f5f5f5;
+    background: #fbf6ec;
 }
 
 .heading {
-    background: linear-gradient(90deg, #8FD9F8, #0000FF);
+    background: linear-gradient(90deg, #f9b572, #1f6b4a);
     padding: 10px 30px;
     color: white;
     display: flex;
@@ -47,7 +48,7 @@ body {
 }
 
 .icons i:hover {
-  color:blue;
+  color:#f26b0f;
 }
 
 .social-icons{
@@ -69,14 +70,14 @@ body {
 }
 
 .social-icons a:hover {
-  color:blue;
+  color:#f26b0f;
   transform: scale(1.2);
 }
 
 nav {
     display: flex;
     justify-content: center;
-    background: #222;
+    background: #0a3a2a;
     position: sticky;
     top: 0;
 }
@@ -89,7 +90,7 @@ nav a {
 }
 
 nav a:hover {
-    background: #8FD9F8;
+    background: #f9b572;
 }
 
 .post-container {
@@ -99,7 +100,7 @@ nav a:hover {
 }
 
 .category {
-    color: #1F51FF;
+    color: #d95d08;
     font-size: 30px;
 }
 
@@ -114,7 +115,7 @@ nav a:hover {
     font-size: 13px;
     font-weight: 500;
     color: white;
-    background: #1F51FF;
+    background: #d95d08;
     padding: 6px 14px;
     border-radius: 16px;
     cursor: pointer;
@@ -123,9 +124,9 @@ nav a:hover {
 }
 
 .tags span:hover {
-    background: #1F51FF;
+    background: #d95d08;
     color: #fff;
-    border-color: #1F51FF;
+    border-color: #d95d08;
     transform: translateY(-2px);
 }
 
@@ -140,7 +141,7 @@ nav a:hover {
 .single-post h1 {
     font-size: 36px;
     margin: 15px 0 20px;
-    color: #222;
+    color: #0a3a2a;
     line-height: 1.3;
 }
 
@@ -164,7 +165,7 @@ nav a:hover {
     height: 48px;
     border-radius: 50%;
     object-fit: cover;
-    border: 2px solid #f5f5f5;
+    border: 2px solid #fbf6ec;
 }
 
 .author-info {
@@ -176,7 +177,7 @@ nav a:hover {
 .author-name {
     font-size: 16px;
     font-weight: 600;
-    color: #222;
+    color: #0a3a2a;
 }
 
 .post-date {
@@ -189,7 +190,7 @@ nav a:hover {
     align-items: center;
     gap: 8px;
     padding: 10px 20px;
-    background: #1F51FF;
+    background: #d95d08;
     color: #fff;
     border: none;
     border-radius: 25px;
@@ -200,7 +201,7 @@ nav a:hover {
 }
 
 .share-btn:hover {
-    background: #000080;
+    background: #0a3a2a;
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(249, 168, 38, 0.3);
 }
@@ -222,7 +223,7 @@ nav a:hover {
 .post-content h2 {
     font-size: 26px;
     margin: 35px 0 15px;
-    color: #222;
+    color: #0a3a2a;
 }
 
 .post-content ul {
@@ -235,8 +236,8 @@ nav a:hover {
 }
 
 .post-content blockquote {
-    background: #B3EBF2;
-    border-left: 4px solid #1F51FF;
+    background: #fde5cc;
+    border-left: 4px solid #d95d08;
     padding: 20px;
     margin: 30px 0;
     font-style: italic;
@@ -253,11 +254,11 @@ nav a:hover {
 .comment-section h3 {
     font-size: 24px;
     margin-bottom: 30px;
-    color: #222;
+    color: #0a3a2a;
 }
 
 .comment-form {
-    background: #f9f9f9;
+    background: #fbf6ec;
     padding: 25px;
     border-radius: 12px;
     margin-bottom: 40px;
@@ -290,11 +291,11 @@ nav a:hover {
 .comment-form input:focus,
 .comment-form textarea:focus {
     outline: none;
-    border-color: #1F51FF;
+    border-color: #d95d08;
 }
 
 .submit-btn {
-    background: #1F51FF;
+    background: #d95d08;
     color: #fff;
     padding: 12px 30px;
     border: none;
@@ -306,7 +307,7 @@ nav a:hover {
 }
 
 .submit-btn:hover {
-    background: #000080;
+    background: #0a3a2a;
 }
 
 .comments-list {
@@ -341,12 +342,12 @@ nav a:hover {
 
 .comment-author {
     font-weight: 600;
-    color: #222;
+    color: #0a3a2a;
     font-size: 15px;
 }
 
 .author-badge {
-    background: #1F51FF;
+    background: #d95d08;
     color: #fff;
     font-size: 11px;
     padding: 2px 8px;
@@ -369,7 +370,7 @@ nav a:hover {
 .reply-btn {
     background: none;
     border: none;
-    color: #1F51FF;
+    color: #d95d08;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
@@ -437,7 +438,7 @@ nav a:hover {
 }
 
 .btn {
-    background: #8FD9F8;
+    background: #f9b572;
     color: black;
     padding: 10px 20px;
     border: none;
@@ -446,7 +447,7 @@ nav a:hover {
 }
 
 .btn:hover {
-    background: #0000FF;
+    background: #1f6b4a;
 }
 
 .gallery {
@@ -470,7 +471,7 @@ nav a:hover {
 }
 
 .footer {
-    background: #222;
+    background: #0a3a2a;
     color: white;
     padding: 20px;
     text-align: center;
@@ -491,7 +492,7 @@ nav a:hover {
 }
 
 .footer-contact a {
-    color: #4da6ff;
+    color: #ffb066;
     text-decoration: none;
 }
 
@@ -500,3 +501,43 @@ nav a:hover {
 }
 
 
+
+.body {
+    font-family:'Nunito',sans-serif;
+    background:#fbf6ec;
+}
+
+.h1,h2,h3 {
+    font-family:'Lora',serif!important;
+    color:#0a3a2a;
+}
+
+.heading h1,.footer h1,.footer h3 {
+    color:#fff;
+}
+
+.nav {
+    background:#14573f;
+    z-index:10;
+}
+
+.nav a:hover {
+    background:#f26b0f;
+    color:#fff;
+}
+
+.btn {
+    background:#0a3a2a;
+    color:#fff;
+    border-radius:8px;
+}
+
+.btn:hover {
+    background:#f26b0f;
+    color:#fff;
+}
+
+nav a.active,nav a.active:hover {
+    background:#f26b0f!important;
+    color:#fff!important;
+}

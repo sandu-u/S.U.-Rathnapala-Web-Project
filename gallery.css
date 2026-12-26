@@ -6,11 +6,11 @@
 
 body {
     font-family: 'Segoe UI', sans-serif;
-    background: #f5f5f5;
+    background: #fbf6ec;
 }
 
 .heading {
-    background: linear-gradient(90deg, #8FD9F8, #0000FF);
+    background: linear-gradient(90deg, #f9b572, #1f6b4a);
     padding: 10px 30px;
     color: white;
     display: flex;
@@ -47,7 +47,7 @@ body {
 }
 
 .icons i:hover {
-  color:blue;
+  color:#f26b0f;
 }
 
 .social-icons{
@@ -69,14 +69,14 @@ body {
 }
 
 .social-icons a:hover {
-  color:blue;
+  color:#f26b0f;
   transform: scale(1.2);
 }
 
 nav {
     display: flex;
     justify-content: center;
-    background: #222;
+    background: #0a3a2a;
     position: sticky;
     top: 0;
 }
@@ -89,7 +89,7 @@ nav a {
 }
 
 nav a:hover {
-    background: #8FD9F8;
+    background: #f9b572;
 }
 
 .gallery {
@@ -132,8 +132,128 @@ nav a:hover {
    transform: scale(1.05);
 }
 
+.gallery02 {
+   display: flex;
+   gap: 20px;
+   justify-content: center;
+   flex-wrap: wrap;
+   margin: 50px 0;
+}
+
+.gallery02 img {
+   width: 400px;
+   height: 300px;
+   object-fit: cover;
+   border-radius: 10px;
+   transition: 0.3s;
+}
+
+.gallery02 img:hover {
+   transform: scale(1.05);
+}
+
+.gallery03 {
+   display: flex;
+   gap: 20px;
+   justify-content: center;
+   flex-wrap: wrap;
+   margin: 50px 0;
+}
+
+.gallery03 img {
+   width: 400px;
+   height: 300px;
+   object-fit: cover;
+   border-radius: 10px;
+   transition: 0.3s;
+}
+
+.gallery03 img:hover {
+   transform: scale(1.05);
+}
+
+.gallery04 {
+   display: flex;
+   gap: 20px;
+   justify-content: center;
+   flex-wrap: wrap;
+   margin: 50px 0;
+}
+
+.gallery04 img {
+   width: 400px;
+   height: 500px;
+   object-fit: cover;
+   border-radius: 10px;
+   transition: 0.3s;
+}
+
+.gallery04 img:hover {
+   transform: scale(1.05);
+}
+
+.gallery05 {
+   display: flex;
+   gap: 20px;
+   justify-content: center;
+   flex-wrap: wrap;
+   margin: 50px 0;
+}
+
+.gallery05 img {
+   width: 400px;
+   height: 600px;
+   object-fit: cover;
+   border-radius: 10px;
+   transition: 0.3s;
+}
+
+.gallery05 img:hover {
+   transform: scale(1.05);
+}
+
+.gallery06 {
+   display: flex;
+   gap: 20px;
+   justify-content: center;
+   flex-wrap: wrap;
+   margin: 50px 0;
+}
+
+.gallery06 img {
+   width: 400px;
+   height: 600px;
+   object-fit: cover;
+   border-radius: 10px;
+   transition: 0.3s;
+}
+
+.gallery06 img:hover {
+   transform: scale(1.05);
+}
+
+.gallery07 {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 50px 0;
+ }
+ 
+ .gallery07 img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+ }
+ 
+ .gallery07 img:hover {
+    transform: scale(1.05);
+ }
+
 .footer {
-    background: #222;
+    background: #0a3a2a;
     color: white;
     padding: 20px;
     text-align: center;
@@ -154,10 +274,50 @@ nav a:hover {
 }
 
 .footer-contact a {
-    color: #4da6ff;
+    color: #ffb066;
     text-decoration: none;
 }
 
 .footer-contact a:hover {
     text-decoration: underline;
+}
+
+.body {
+    font-family:'Nunito',sans-serif;
+    background:#fbf6ec;
+}
+
+.h1,h2,h3 {
+    font-family:'Lora',serif!important;
+    color:#0a3a2a;
+} 
+
+.heading h1,.footer h1,.footer h3 { 
+    color:#fff;
+}
+
+.nav { 
+    background:#14573f;
+    z-index:10;
+}
+
+.nav a:hover { 
+    background:#f26b0f;
+    color:#fff;
+}
+
+.btn {
+    background:#0a3a2a;
+    color:#fff;
+    border-radius:8px;
+}
+
+.btn:hover {
+    background:#f26b0f;
+    color:#fff;
+}
+
+nav a.active,nav a.active:hover {
+    background:#f26b0f!important;
+    color:#fff!important;
 }

@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Nunito:wght@400;600;700&display=swap');
 * {
     margin: 0;
     padding: 0;
@@ -6,11 +7,11 @@
 
 body {
     font-family: 'Segoe UI', sans-serif;
-    background: #f5f5f5;
+    background: #fbf6ec;
 }
 
 .heading {
-    background: linear-gradient(90deg, #8FD9F8, #0000FF);
+    background: linear-gradient(90deg, #f9b572, #1f6b4a);
     padding: 10px 30px;
     color: white;
     display: flex;
@@ -47,7 +48,7 @@ body {
 }
 
 .icons i:hover {
-  color:blue;
+  color:#f26b0f;
 }
 
 .social-icons{
@@ -69,14 +70,14 @@ body {
 }
 
 .social-icons a:hover {
-  color:blue;
+  color:#f26b0f;
   transform: scale(1.2);
 }
 
 nav {
     display: flex;
     justify-content: center;
-    background: #222;
+    background: #0a3a2a;
     position: sticky;
     top: 0;
 }
@@ -89,7 +90,7 @@ nav a {
 }
 
 nav a:hover {
-    background: #8FD9F8;
+    background: #f9b572;
 }
 
 .hero {
@@ -105,7 +106,7 @@ nav a:hover {
 .hero-text { 
     font-size: 3rem; 
     margin-bottom: 1rem; 
-    color: blue;
+    color:#f26b0f;
 }
 
 .hero img {
@@ -171,7 +172,7 @@ nav a:hover {
     font-size: 27px;
     margin: 3px 0;
     font-family: Poppins;
-    color: #0000FF;
+    color: #1f6b4a;
 }
 
 .card p {
@@ -193,7 +194,7 @@ nav a:hover {
 }
 
 .card1 {
-    background: #B3EBF2;
+    background: #fde5cc;
     width: 90%;
     max-width: 1200px;
     margin: 40px auto;
@@ -212,14 +213,14 @@ nav a:hover {
     font-size: 30px;
     margin: 3px 0;
     font-family: arial;
-    color: blue;
+    color:#f26b0f;
 }
 
 .card1 h3 {
     font-size: 25px;
     margin: 3px 0;
     font-family: arial;
-    color: #44CDE6;
+    color: #f26b0f;
 }
 
 .card1 h4 {
@@ -256,7 +257,7 @@ nav a:hover {
 }
 
 .footer {
-    background: #222;
+    background: #0a3a2a;
     color: white;
     padding: 20px;
     text-align: center;
@@ -277,10 +278,50 @@ nav a:hover {
 }
 
 .footer-contact a {
-    color: #4da6ff;
+    color: #ffb066;
     text-decoration: none;
 }
 
 .footer-contact a:hover {
     text-decoration: underline;
+}
+
+.body {
+    font-family:'Nunito',sans-serif;
+    background:#fbf6ec;
+}
+
+.h1,h2,h3 {
+    font-family:'Lora',serif!important;
+    color:#0a3a2a;
+}
+
+.heading h1,.footer h1,.footer h3 {
+    color:#fff;
+}
+
+.nav {
+    background:#14573f;
+    z-index:10;
+}
+
+.nav a:hover {
+    background:#f26b0f;
+    color:#fff;
+}
+
+.btn {
+    background:#0a3a2a;
+    color:#fff;
+    border-radius:8px;
+}
+
+.btn:hover {
+    background:#f26b0f;
+    color:#fff;
+}
+
+nav a.active,nav a.active:hover {
+    background:#f26b0f!important;
+    color:#fff!important;
 }

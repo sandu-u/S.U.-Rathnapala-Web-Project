@@ -1,0 +1,35 @@
+PAWFECT BITES - COMPLETE LOCAL DATABASE SETUP (WINDOWS / XAMPP)
+
+1. BACK UP YOUR CURRENT pawfect_bites folder first.
+2. Extract this ZIP. Copy the contents of the included project folder into:
+   C:\xampp\htdocs\pawfect_bites\
+   Allow replacement when asked. Your original HTML/CSS design files are retained;
+   only login.html, contact.html, blog.html, products.html, shop.js and backend files
+   have database integration changes. Other pages/assets remain from your original ZIP.
+3. Start Apache and MySQL in XAMPP.
+4. Open http://localhost/phpmyadmin
+5. Select the pawfect_bites database (or create it if not present).
+6. Select Import, choose backend/schema.sql, then click Import/Go.
+   This creates tables and inserts the existing product catalogue and first blog post.
+   It uses CREATE TABLE IF NOT EXISTS and upserts seeded products; it does not drop tables.
+7. If you created the first basic tables earlier, open once:
+   http://localhost/pawfect_bites/backend/upgrade-database.php
+   (If you did not create old tables, you can skip this.)
+8. Open http://localhost/pawfect_bites/backend/test-connection.php
+9. Open http://localhost/pawfect_bites/login.html and register an account, then sign in.
+10. Contact form submissions save to contact_messages.
+11. Blog comments save as pending for moderation (they are not automatically public).
+12. Product Buy buttons add products to the signed-in user's MySQL cart.
+13. The cart checkout creates an order and order_details and reduces stock.
+
+IMPORTANT:
+- This is a local learning project. Before public hosting, configure a non-root MySQL user,
+  HTTPS, CSRF protection, rate limiting, email verification and admin moderation.
+- Default XAMPP MySQL credentials in backend/config/database.php are root / blank password.
+  Change these if your local MySQL setup differs.
+- The login page retains its existing page structure and styles; only form wiring and
+  status messages were added. Registration/login require PHP URLs via localhost, not file://.
+- Existing product catalogue prices are seeded as displayed in products.html.
+- Blog post 1 is seeded for the existing article. Comments require post_id=1.
+- About, Gallery, Feeding Guide and static content pages do not need database storage unless
+  you want an admin-managed content system later.

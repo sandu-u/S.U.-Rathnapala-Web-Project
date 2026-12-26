@@ -1,5 +1,7 @@
 <html>
 	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
     		<title>Pawfect Bites</title>
     		<link rel="stylesheet" href="contact.css">
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -22,7 +24,8 @@
 			<a href="products.html">Products</a>
 			<a href="gallery.html">Gallery</a>
     			<a href="blog.html">Blog</a>
-    			<a href="contact.html">Contact</a>
+			<a href="feeding guide.html">Feeding Guide</a>
+    			<a class="active" aria-current="page" href="contact.html">Contact</a>
     			<a href="login.html">Login</a>
 		</nav><br><br>
 
@@ -34,16 +37,36 @@
     			<i class="fas fa-search"></i></center>
   		</div>
 
-		<div class="section">
-		<form>
-			<input type="text" name="Name" placeholder="Name"><br><br>
-			<input type="text" name="E-mail" placeholder="E-mail"><br><br>
-			<input type="text" name="Contact" placeholder="Contact No."><br><br>
-			<textarea name="Message" rows="4" cols="60" placeholder="Message..."></textarea><br><br>
-			<button class="btn">Send</button>
-		</form>
+		<div class="pb contact">
+			<div>
+				<h2>Get in touch</h2>
+
+			<div class="info box">
+				<i class="fas fa-phone"></i>
+				<span><b>Phone</b>+94 763767243</span>
+			</div>
+
+			<div class="info box">
+				<i class="fas fa-envelope"></i>
+				<span><b>E-mail</b>pawfectbites20@gmail.com</span>
+			</div>
+
+			<div class="info box">
+				<i class="fas fa-globe"></i>
+				<span><b>Website</b>https://pawfectbites.com</span>
+			</div>
 		</div>
- 
+
+			<form class="box" id="contactForm">
+				<h2>Send a message</h2>
+				<label>Name<input type="text" name="Name" placeholder="Name"></label>
+				<label>E-mail<input type="email" name="E-mail" placeholder="E-mail"></label>
+				<label>Contact No.<input type="tel" name="Contact" placeholder="Contact No."></label>
+				<label>Message<textarea name="Message" rows="5" placeholder="Message..."></textarea></label>
+				<button type="submit" class="btn">Send Message</button><p id="contactMessage" role="status" aria-live="polite"></p>
+			</form>
+		</div>
+
 		<div class="gallery">
 			<img src="photo-1552053831-71594a27632d.jfif">
 			<img src="photo-1558788353-f76d92427f16.jfif">
@@ -70,5 +93,9 @@
 			</div>
 		</div>
 
+		<script>
+			document.getElementById('contactForm')?.addEventListener('submit',async e=>{e.preventDefault();const f=e.currentTarget,m=document.getElementById('contactMessage'),b=f.querySelector('button');b.disabled=true;m.textContent='';try{const r=await fetch('backend/contact/submit.php',{method:'POST',body:new FormData(f),credentials:'same-origin'});const d=await r.json();m.textContent=d.message||'Request completed.';m.style.color=d.success?'#1f6b4a':'#b00020';if(d.success)f.reset();}catch(x){m.textContent='Could not connect to server.';m.style.color='#b00020';}finally{b.disabled=false;}});
+		</script>
+		<script src="shop.js"></script>
 	</body>
 </html>
